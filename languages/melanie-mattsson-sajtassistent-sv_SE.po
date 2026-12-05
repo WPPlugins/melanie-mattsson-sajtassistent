@@ -1,0 +1,542 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sajtassistent 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sv_SE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+
+msgid "Sajtassistent"
+msgstr "Sajtassistent"
+
+msgid "Scan the home page again"
+msgstr "Sök igenom startsidan igen"
+
+msgid "Last scanned %s ago."
+msgstr "Senast genomsökt för %s sedan."
+
+msgid "Open health check"
+msgstr "Öppna hälsokollen"
+
+msgid "Basics"
+msgstr "Grunder"
+
+msgid "Security"
+msgstr "Säkerhet"
+
+msgid "Speed"
+msgstr "Snabbhet"
+
+msgid "GDPR and privacy"
+msgstr "GDPR och integritet"
+
+msgid "Your site is in great shape."
+msgstr "Din sajt är i toppskick."
+
+msgid "Good, but there are a few things to fix."
+msgstr "Bra, men det finns några saker att fixa."
+
+msgid "Several things need attention. Start at the top of the list."
+msgstr "Flera saker behöver ses över. Börja högst upp i listan."
+
+msgid "Your site needs help. Start at the top of the list, one thing at a time."
+msgstr "Din sajt behöver hjälp. Börja högst upp i listan, en sak i taget."
+
+msgid "Health check"
+msgstr "Hälsokoll"
+
+msgid "Switches and cleanup"
+msgstr "Inställningar och städning"
+
+msgid "Done. The fix is turned on."
+msgstr "Klart. Åtgärden är påslagen."
+
+msgid "The home page has been scanned. See the results under GDPR and privacy."
+msgstr "Startsidan är genomsökt. Se resultatet under GDPR och integritet."
+
+msgid "%1$d things to fix, %2$d things are fine."
+msgstr "%1$d saker att fixa, %2$d saker är bra."
+
+msgid "To do"
+msgstr "Att göra"
+
+msgid "Things that are fine (%d)"
+msgstr "Det här är bra (%d)"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Good to fix"
+msgstr "Bra att fixa"
+
+msgid "Important"
+msgstr "Viktigt"
+
+msgid "Fix it for me"
+msgstr "Fixa det åt mig"
+
+msgid "Everything here is off until you turn it on, and you can turn it off again at any time. If something on your site looks wrong after a change, turn that switch off."
+msgstr "Allt här är avstängt tills du slår på det, och du kan stänga av det igen när som helst. Om något på sajten ser konstigt ut efter en ändring, stäng av just den inställningen."
+
+msgid "Save switches"
+msgstr "Spara inställningar"
+
+msgid "Clean up the database"
+msgstr "Städa databasen"
+
+msgid "Removes clutter for good. Take a backup first if you are unsure. Published pages, posts and approved comments are never touched."
+msgstr "Tar bort skräp för gott. Ta en säkerhetskopia först om du är osäker. Publicerade sidor, inlägg och godkända kommentarer rörs aldrig."
+
+msgid "Clean up now"
+msgstr "Städa nu"
+
+msgid "You are not allowed to do this."
+msgstr "Du har inte behörighet att göra det här."
+
+msgid "Find out how safe and fast your site is, in plain language."
+msgstr "Ta reda på hur trygg och snabb din sajt är, på vanlig svenska."
+
+msgid "Run the health check"
+msgstr "Kör hälsokollen"
+
+msgid "Cleanup done. %s item was removed."
+msgid_plural "Cleanup done. %s items were removed."
+msgstr[0] "Städningen är klar. %s sak togs bort."
+msgstr[1] "Städningen är klar. %s saker togs bort."
+
+msgid "Login protection has stopped password guessing %s time."
+msgid_plural "Login protection has stopped password guessing %s times."
+msgstr[0] "Inloggningsskyddet har stoppat lösenordsgissning %s gång."
+msgstr[1] "Inloggningsskyddet har stoppat lösenordsgissning %s gånger."
+
+msgid "%d thing to fix."
+msgid_plural "%d things to fix."
+msgstr[0] "%d sak att fixa."
+msgstr[1] "%d saker att fixa."
+
+msgid "WordPress needs to be updated"
+msgstr "WordPress behöver uppdateras"
+
+msgid "Updates close security holes. Take a backup and then update."
+msgstr "Uppdateringar täpper till säkerhetshål. Ta en säkerhetskopia och uppdatera sedan."
+
+msgid "Go to updates"
+msgstr "Gå till uppdateringar"
+
+msgid "WordPress is up to date"
+msgstr "WordPress är uppdaterat"
+
+msgid "You have the latest version."
+msgstr "Du har den senaste versionen."
+
+msgid "Old plugins are the most common way sites get hacked."
+msgstr "Gamla tillägg är det vanligaste sättet som sajter blir hackade på."
+
+msgid "All plugins and themes are up to date"
+msgstr "Alla tillägg och teman är uppdaterade"
+
+msgid "Nothing is waiting to be updated."
+msgstr "Inget väntar på att uppdateras."
+
+msgid "Plugins you don't use can still contain security holes. Delete the ones you don't need."
+msgstr "Tillägg som du inte använder kan ändå innehålla säkerhetshål. Radera de som du inte behöver."
+
+msgid "Show unused plugins"
+msgstr "Visa oanvända tillägg"
+
+msgid "No unused plugins"
+msgstr "Inga oanvända tillägg"
+
+msgid "Every installed plugin is in use."
+msgstr "Alla installerade tillägg används."
+
+msgid "Your server runs PHP %s"
+msgstr "Din server kör PHP %s"
+
+msgid "That is a modern version."
+msgstr "Det är en modern version."
+
+msgid "PHP is the language WordPress runs on. Old versions get no security fixes and are slower. Ask your web host to switch to PHP 8.2 or newer, it is usually one click in their control panel."
+msgstr "PHP är språket som WordPress körs på. Gamla versioner får inga säkerhetsuppdateringar och är långsammare. Be ditt webbhotell att byta till PHP 8.2 eller nyare, det är oftast ett klick i deras kontrollpanel."
+
+msgid "The site uses a secure connection (https)"
+msgstr "Sajten använder säker anslutning (https)"
+
+msgid "Visitors see the padlock in the browser."
+msgstr "Besökarna ser hänglåset i webbläsaren."
+
+msgid "The site does not use a secure connection (https)"
+msgstr "Sajten använder inte säker anslutning (https)"
+
+msgid "Without https, passwords and form data travel unprotected and browsers warn visitors. Most web hosts give you a free certificate. Turn it on there, then change the address under Settings > General."
+msgstr "Utan https skickas lösenord och formulär oskyddat och webbläsare varnar besökarna. De flesta webbhotell ger dig ett gratis certifikat. Slå på det där och ändra sedan adressen under Inställningar > Allmänt."
+
+msgid "Open general settings"
+msgstr "Öppna allmänna inställningar"
+
+msgid "A backup plugin is active"
+msgstr "Ett tillägg för säkerhetskopior är aktivt"
+
+msgid "Check now and then that the backups are actually stored somewhere other than the site itself."
+msgstr "Kontrollera då och då att säkerhetskopiorna verkligen sparas någon annanstans än på själva sajten."
+
+msgid "No backup plugin found"
+msgstr "Inget tillägg för säkerhetskopior hittades"
+
+msgid "Your web host may take backups for you, so check that first. If not, install a free backup plugin such as UpdraftPlus and save the backups to cloud storage."
+msgstr "Ditt webbhotell kanske tar säkerhetskopior åt dig, så kolla det först. Om inte, installera ett gratis tillägg som UpdraftPlus och spara kopiorna i molnet."
+
+msgid "Find a backup plugin"
+msgstr "Hitta ett tillägg för säkerhetskopior"
+
+msgid "Search engines are asked not to show your site"
+msgstr "Sökmotorer ombeds att inte visa din sajt"
+
+msgid "This is right while you are building the site, but must be turned off when it goes live, otherwise customers can't find you on Google."
+msgstr "Det är rätt medan du bygger sajten, men måste stängas av när den går live, annars hittar kunderna dig inte på Google."
+
+msgid "Open reading settings"
+msgstr "Öppna läsinställningar"
+
+msgid "Search engines can find your site"
+msgstr "Sökmotorer kan hitta din sajt"
+
+msgid "Your site is open to Google and other search engines."
+msgstr "Din sajt är öppen för Google och andra sökmotorer."
+
+msgid "There is a user called \"admin\""
+msgstr "Det finns en användare som heter \"admin\""
+
+msgid "\"admin\" is the first username robots try. Create a new administrator with another name, log in as that user, and delete \"admin\" (you can move its content to the new user)."
+msgstr "\"admin\" är det första användarnamnet som robotar testar. Skapa en ny administratör med ett annat namn, logga in som den och radera \"admin\" (du kan flytta över innehållet till den nya användaren)."
+
+msgid "Add a new user"
+msgstr "Lägg till ny användare"
+
+msgid "No user is called \"admin\""
+msgstr "Ingen användare heter \"admin\""
+
+msgid "Robots can't guess the most common username."
+msgstr "Robotar kan inte gissa det vanligaste användarnamnet."
+
+msgid "Error messages are shown to visitors"
+msgstr "Felmeddelanden visas för besökarna"
+
+msgid "Debug mode is on and shows technical errors on the site. They can reveal details about your server. Ask your developer or web host to set WP_DEBUG to false in wp-config.php."
+msgstr "Felsökningsläget är på och visar tekniska fel på sajten. De kan avslöja detaljer om din server. Be din utvecklare eller ditt webbhotell att sätta WP_DEBUG till false i wp-config.php."
+
+msgid "Error messages are hidden from visitors"
+msgstr "Felmeddelanden är dolda för besökarna"
+
+msgid "Technical errors are not shown on the site."
+msgstr "Tekniska fel visas inte på sajten."
+
+msgid "Anyone can register and get extra rights"
+msgstr "Vem som helst kan registrera sig och få extra behörighet"
+
+msgid "New users automatically get the role \"%s\". Change it to Subscriber or turn off registration."
+msgstr "Nya användare får automatiskt rollen \"%s\". Ändra till Prenumerant eller stäng av registreringen."
+
+msgid "Anyone can register on the site"
+msgstr "Vem som helst kan registrera sig på sajten"
+
+msgid "That is fine for a shop or a member site. If you don't need it, turn it off to avoid fake accounts."
+msgstr "Det är bra för en butik eller medlemssajt. Om du inte behöver det, stäng av det för att slippa falska konton."
+
+msgid "Visitors can't create accounts"
+msgstr "Besökare kan inte skapa konton"
+
+msgid "Only you decide who gets a login."
+msgstr "Bara du bestämmer vem som får en inloggning."
+
+msgid "Code can be edited from the admin"
+msgstr "Kod kan ändras från adminpanelen"
+
+msgid "Code editing in the admin is turned off"
+msgstr "Kodredigering i adminpanelen är avstängd"
+
+msgid "Robots can guess passwords without limit"
+msgstr "Robotar kan gissa lösenord hur många gånger som helst"
+
+msgid "Login attempts are limited"
+msgstr "Inloggningsförsöken är begränsade"
+
+msgid "XML-RPC is turned on"
+msgstr "XML-RPC är påslaget"
+
+msgid "XML-RPC is turned off"
+msgstr "XML-RPC är avstängt"
+
+msgid "Visitors can find out usernames"
+msgstr "Besökare kan ta reda på användarnamn"
+
+msgid "Usernames are hidden from visitors"
+msgstr "Användarnamnen är dolda för besökare"
+
+msgid "Basic security headers are missing"
+msgstr "Grundläggande säkerhetsrubriker saknas"
+
+msgid "Basic security headers are sent"
+msgstr "Grundläggande säkerhetsrubriker skickas"
+
+msgid "WordPress reads %s MB of settings on every page view"
+msgstr "WordPress läser in %s MB inställningar vid varje sidvisning"
+
+msgid "This usually comes from plugins you have removed that left data behind. Ask your developer to clean up the options table."
+msgstr "Det beror oftast på borttagna tillägg som lämnat data efter sig. Be din utvecklare att städa tabellen med inställningar (options)."
+
+msgid "The settings WordPress loads on every page are small"
+msgstr "Inställningarna som WordPress läser in på varje sida är små"
+
+msgid "No unnecessary data slows down each page view."
+msgstr "Ingen onödig data gör sidvisningarna långsammare."
+
+msgid "The database holds %s items you can clean away"
+msgstr "Databasen innehåller %s saker som du kan städa bort"
+
+msgid "Old versions, drafts, trash and spam make the database bigger and slower."
+msgstr "Gamla versioner, utkast, papperskorg och skräppost gör databasen större och långsammare."
+
+msgid "The database is tidy"
+msgstr "Databasen är städad"
+
+msgid "There is little old clutter in the database."
+msgstr "Det finns lite gammalt skräp i databasen."
+
+msgid "%d plugins are active"
+msgstr "%d tillägg är aktiva"
+
+msgid "Each plugin adds work to every page view. See if some do the same job or are no longer needed."
+msgstr "Varje tillägg ger extra arbete vid varje sidvisning. Se om några gör samma sak eller inte längre behövs."
+
+msgid "%d active plugins is a reasonable number"
+msgstr "%d aktiva tillägg är ett rimligt antal"
+
+msgid "The number of plugins is not a problem."
+msgstr "Antalet tillägg är inget problem."
+
+msgid "An extra emoji script loads on every page"
+msgstr "Ett extra emoji-skript laddas på varje sida"
+
+msgid "The emoji script is removed"
+msgstr "Emoji-skriptet är borttaget"
+
+msgid "Every saved version of every page is kept forever"
+msgstr "Alla sparade versioner av alla sidor sparas för alltid"
+
+msgid "The number of saved versions is limited"
+msgstr "Antalet sparade versioner är begränsat"
+
+msgid "The site has a published privacy policy"
+msgstr "Sajten har en publicerad integritetspolicy"
+
+msgid "Read through it now and then so it matches the services you actually use."
+msgstr "Läs igenom den då och då så att den stämmer med de tjänster du faktiskt använder."
+
+msgid "The privacy policy is missing or not published"
+msgstr "Integritetspolicy saknas eller är inte publicerad"
+
+msgid "GDPR requires you to tell visitors what personal data you collect and why. WordPress has a template you can fill in."
+msgstr "GDPR kräver att du berättar för besökarna vilka personuppgifter du samlar in och varför. WordPress har en mall som du kan fylla i."
+
+msgid "Open privacy settings"
+msgstr "Öppna integritetsinställningar"
+
+msgid "Full IP addresses are saved with comments"
+msgstr "Hela IP-adresser sparas med kommentarer"
+
+msgid "IP addresses on comments are shortened"
+msgstr "IP-adresser på kommentarer förkortas"
+
+msgid "Scan the home page"
+msgstr "Sök igenom startsidan"
+
+msgid "The home page has not been scanned yet"
+msgstr "Startsidan har inte genomsökts än"
+
+msgid "The scan looks for services that send visitor data to other companies, such as Google Analytics, Facebook and Google Fonts."
+msgstr "Sökningen letar efter tjänster som skickar besökardata till andra företag, till exempel Google Analytics, Facebook och Google Fonts."
+
+msgid "The home page could not be scanned"
+msgstr "Startsidan kunde inte genomsökas"
+
+msgid "The site could not load its own home page (%s). Some web hosts block this. Try again later."
+msgstr "Sajten kunde inte läsa in sin egen startsida (%s). Vissa webbhotell blockerar det. Försök igen senare."
+
+msgid "The home page uses %s"
+msgstr "Startsidan använder %s"
+
+msgid "Tracking runs without a cookie banner"
+msgstr "Spårning körs utan cookie-banner"
+
+msgid "The services above need the visitor's consent before they load, but no cookie consent tool was found. Install a cookie banner plugin that blocks them until the visitor says yes."
+msgstr "Tjänsterna ovan kräver besökarens samtycke innan de laddas, men inget verktyg för cookie-samtycke hittades. Installera ett tillägg för cookie-banner som blockerar dem tills besökaren säger ja."
+
+msgid "Find a cookie banner"
+msgstr "Hitta en cookie-banner"
+
+msgid "No tracking services found on the home page"
+msgstr "Inga spårningstjänster hittades på startsidan"
+
+msgid "Pages with forms, maps or videos may still use them, so check those pages too."
+msgstr "Sidor med formulär, kartor eller filmer kan ändå använda dem, så kolla de sidorna också."
+
+msgid "A cookie consent tool was found"
+msgstr "Ett verktyg för cookie-samtycke hittades"
+
+msgid "Check that it really blocks the services above until the visitor says yes."
+msgstr "Kontrollera att det verkligen blockerar tjänsterna ovan tills besökaren säger ja."
+
+msgid "No services that need a cookie banner were found"
+msgstr "Inga tjänster som kräver cookie-banner hittades"
+
+msgid "Fix the points above, and check pages with forms, maps or videos too."
+msgstr "Fixa punkterna ovan och kolla även sidor med formulär, kartor eller filmer."
+
+msgid "%d plugin or theme needs updating"
+msgid_plural "%d plugins or themes need updating"
+msgstr[0] "%d tillägg eller tema behöver uppdateras"
+msgstr[1] "%d tillägg eller teman behöver uppdateras"
+
+msgid "%d plugin is installed but not in use"
+msgid_plural "%d plugins are installed but not in use"
+msgstr[0] "%d tillägg är installerat men används inte"
+msgstr[1] "%d tillägg är installerade men används inte"
+
+msgid "Old saved versions of pages and posts"
+msgstr "Gamla sparade versioner av sidor och inlägg"
+
+msgid "Empty automatic drafts"
+msgstr "Tomma automatiska utkast"
+
+msgid "Pages and posts in the trash"
+msgstr "Sidor och inlägg i papperskorgen"
+
+msgid "Spam and deleted comments"
+msgstr "Skräppost och raderade kommentarer"
+
+msgid "Too many failed login attempts. Please try again in %d minute."
+msgid_plural "Too many failed login attempts. Please try again in %d minutes."
+msgstr[0] "För många misslyckade inloggningsförsök. Försök igen om %d minut."
+msgstr[1] "För många misslyckade inloggningsförsök. Försök igen om %d minuter."
+
+msgid "Sends every visitor's IP address to Google. Turn on \"Stop loading fonts from Google\", or use a plugin that stores the fonts on your own server."
+msgstr "Skickar varje besökares IP-adress till Google. Slå på \"Sluta ladda typsnitt från Google\", eller använd ett tillägg som sparar typsnitten på din egen server."
+
+msgid "Needs the visitor's consent before it loads. In 2023 the Swedish Data Protection Authority (IMY) fined Swedish companies for how they used Google Analytics."
+msgstr "Kräver besökarens samtycke innan det laddas. År 2023 bötfällde Integritetsskyddsmyndigheten (IMY) svenska företag för hur de använde Google Analytics."
+
+msgid "Tracks visitors for advertising and needs consent before it loads."
+msgstr "Spårar besökare för reklam och kräver samtycke innan det laddas."
+
+msgid "Records how visitors use the page and needs consent before it loads."
+msgstr "Spelar in hur besökare använder sidan och kräver samtycke innan det laddas."
+
+msgid "Normal YouTube embeds set tracking cookies. Turn on \"Use YouTube's privacy-enhanced mode\"."
+msgstr "Vanliga inbäddade YouTube-filmer sätter spårningscookies. Slå på \"Använd YouTubes integritetsläge\"."
+
+msgid "An embedded map sends visitor data to Google. Consider a picture of the map that links to Google Maps instead."
+msgstr "En inbäddad karta skickar besökardata till Google. Överväg en bild på kartan som länkar till Google Maps i stället."
+
+msgid "Sends visitor data to Google. Mention it in your privacy policy, or switch to a privacy-friendly spam check."
+msgstr "Skickar besökardata till Google. Nämn det i din integritetspolicy, eller byt till ett integritetsvänligt skräppostskydd."
+
+msgid "Profile pictures are loaded from Gravatar, which receives a code made from the commenter's email address. You can turn avatars off under Settings > Discussion."
+msgstr "Profilbilder laddas från Gravatar, som får en kod gjord av kommentatorns e-postadress. Du kan stänga av profilbilder under Inställningar > Diskussion."
+
+msgid "The home page answered with code %d."
+msgstr "Startsidan svarade med kod %d."
+
+msgid "Turn off the code editor in the admin"
+msgstr "Stäng av kodredigeraren i adminpanelen"
+
+msgid "Stops anyone who gets into an admin account from changing theme and plugin code directly in WordPress."
+msgstr "Hindrar den som tar sig in på ett adminkonto från att ändra kod i teman och tillägg direkt i WordPress."
+
+msgid "Limit login attempts"
+msgstr "Begränsa inloggningsförsök"
+
+msgid "After 5 wrong passwords from the same address, that address has to wait 15 minutes. This stops password-guessing robots."
+msgstr "Efter 5 felaktiga lösenord från samma adress måste den adressen vänta i 15 minuter. Det stoppar robotar som gissar lösenord."
+
+msgid "Hide whether a username exists on failed login"
+msgstr "Dölj om ett användarnamn finns vid misslyckad inloggning"
+
+msgid "Shows the same message for a wrong username and a wrong password, so attackers cannot find out which usernames exist."
+msgstr "Visar samma meddelande för fel användarnamn och fel lösenord, så att angripare inte kan ta reda på vilka användarnamn som finns."
+
+msgid "Turn off XML-RPC"
+msgstr "Stäng av XML-RPC"
+
+msgid "An old remote interface that is often used for password attacks. Leave it on only if you post from an old app that needs it."
+msgstr "Ett gammalt fjärrgränssnitt som ofta används för lösenordsattacker. Låt det vara på bara om du publicerar från en gammal app som behöver det."
+
+msgid "Hide the list of usernames from visitors"
+msgstr "Dölj användarnamnen för besökare"
+
+msgid "Stops visitors from finding usernames through author links or the public user list in the REST API."
+msgstr "Hindrar besökare från att hitta användarnamn via författarlänkar eller den öppna användarlistan i REST-API:t."
+
+msgid "Hide the WordPress version number"
+msgstr "Dölj WordPress-versionen"
+
+msgid "Removes the version number from the page code, so robots cannot easily look for known holes in your version."
+msgstr "Tar bort versionsnumret från sidans kod, så att robotar inte lika lätt kan leta efter kända hål i din version."
+
+msgid "Send basic security headers"
+msgstr "Skicka grundläggande säkerhetsrubriker"
+
+msgid "Tells browsers to block some common tricks, such as showing your site inside someone else's page."
+msgstr "Säger åt webbläsare att blockera några vanliga knep, till exempel att visa din sajt inuti någon annans sida."
+
+msgid "Remove the emoji script"
+msgstr "Ta bort emoji-skriptet"
+
+msgid "WordPress loads an extra script on every page to draw emojis. All modern browsers can do this on their own."
+msgstr "WordPress laddar ett extra skript på varje sida för att rita emojis. Alla moderna webbläsare klarar det själva."
+
+msgid "Remove embed discovery code"
+msgstr "Ta bort kod för inbäddning"
+
+msgid "Removes code that lets other sites embed your posts. Embedding YouTube and similar on your own site still works."
+msgstr "Tar bort kod som låter andra sajter bädda in dina inlägg. Att bädda in YouTube och liknande på din egen sajt fungerar fortfarande."
+
+msgid "Keep at most 5 saved versions per page"
+msgstr "Spara högst 5 versioner per sida"
+
+msgid "WordPress saves every version of every page forever. Keeping the 5 latest stops the database from growing without end."
+msgstr "WordPress sparar alla versioner av alla sidor för alltid. Att bara behålla de 5 senaste hindrar databasen från att växa i all oändlighet."
+
+msgid "Calm down background requests in the admin"
+msgstr "Lugna ner bakgrundsanropen i adminpanelen"
+
+msgid "The admin asks the server for updates every 15 seconds. Once a minute is enough and lowers the load on cheap hosting."
+msgstr "Adminpanelen frågar servern efter nyheter var 15:e sekund. En gång i minuten räcker och minskar belastningen på billiga webbhotell."
+
+msgid "Shorten IP addresses on new comments"
+msgstr "Förkorta IP-adresser på nya kommentarer"
+
+msgid "An IP address is personal data. This keeps only the first part of the address, which is enough to fight spam."
+msgstr "En IP-adress är en personuppgift. Det här sparar bara första delen av adressen, vilket räcker för att stoppa skräppost."
+
+msgid "Use YouTube's privacy-enhanced mode"
+msgstr "Använd YouTubes integritetsläge"
+
+msgid "Embedded YouTube videos are loaded from youtube-nocookie.com, which does not set tracking cookies until the visitor presses play."
+msgstr "Inbäddade YouTube-filmer laddas från youtube-nocookie.com, som inte sätter spårningscookies förrän besökaren trycker på play."
+
+msgid "Stop loading fonts from Google"
+msgstr "Sluta ladda typsnitt från Google"
+
+msgid "Loading Google Fonts sends every visitor's IP address to Google. In 2022 a German court ordered a site owner to pay damages for this. Your site will use the theme's backup font instead, so check how it looks afterwards."
+msgstr "Google Fonts skickar varje besökares IP-adress till Google. År 2022 dömde en tysk domstol en sajtägare att betala skadestånd för det. Din sajt använder i stället temats reservtypsnitt, så kolla hur det ser ut efteråt."
+
+msgid "<strong>Error:</strong> The username or password is wrong."
+msgstr "<strong>Fel:</strong> Användarnamnet eller lösenordet är fel."
+
+msgid "A plain-language site assistant for small businesses: a health check with a score, one-click security and speed fixes, and a GDPR check for common privacy pitfalls."
+msgstr "En sajtassistent på vanlig svenska för småföretag: en hälsokoll med poäng, säkerhets- och snabbhetsåtgärder med ett klick och en GDPR-koll för vanliga integritetsmissar."
+
+msgid "Sajtassistent – Safe & Fast Site"
+msgstr "Sajtassistent – Trygg & snabb sajt"

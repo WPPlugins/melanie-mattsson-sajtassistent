@@ -1,0 +1,42 @@
+.sajta .nav-tab-wrapper { margin-bottom: 20px; }
+.sajta-score-card { display: flex; gap: 24px; align-items: center; background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 20px 24px; max-width: 900px; }
+.sajta-score-card h2 { margin: 0 0 6px; font-size: 1.4em; }
+.sajta-score-card p { margin: 0; font-size: 14px; color: #50575e; }
+.sajta-score { width: 110px; height: 110px; border-radius: 50%; display: flex; align-items: baseline; justify-content: center; padding-top: 30px; box-sizing: border-box; flex-shrink: 0; border: 8px solid; }
+.sajta-score-num { font-size: 40px; font-weight: 700; line-height: 1; }
+.sajta-score-of { font-size: 13px; margin-left: 2px; color: #50575e; }
+.sajta-score.is-good { border-color: #00a32a; color: #007017; }
+.sajta-score.is-warn { border-color: #dba617; color: #8a6300; }
+.sajta-score.is-bad { border-color: #d63638; color: #b32d2e; }
+.sajta-score.is-small { width: 64px; height: 64px; padding-top: 12px; border-width: 5px; }
+.sajta-score.is-small .sajta-score-num { font-size: 24px; }
+.sajta-list { display: grid; gap: 12px; max-width: 900px; margin-top: 12px; }
+.sajta-item { background: #fff; border: 1px solid #dcdcde; border-left: 5px solid #dcdcde; border-radius: 6px; padding: 14px 18px; }
+.sajta-item.is-bad { border-left-color: #d63638; }
+.sajta-item.is-warn { border-left-color: #dba617; }
+.sajta-item.is-good { border-left-color: #00a32a; }
+.sajta-item h3 { margin: 6px 0 4px; font-size: 15px; }
+.sajta-item p { margin: 0 0 10px; font-size: 13px; color: #3c434a; max-width: 70ch; }
+.sajta-item-head { display: flex; gap: 8px; align-items: center; font-size: 12px; }
+.sajta-badge { font-weight: 600; padding: 2px 8px; border-radius: 10px; background: #f0f0f1; }
+.is-bad .sajta-badge { background: #fcf0f1; color: #b32d2e; }
+.is-warn .sajta-badge { background: #fcf9e8; color: #8a6300; }
+.is-good .sajta-badge { background: #edfaef; color: #007017; }
+.sajta-area { color: #646970; }
+.sajta-inline-form { display: inline-block; margin: 0; }
+.sajta-good { margin-top: 24px; max-width: 900px; }
+.sajta-good summary { cursor: pointer; font-size: 14px; font-weight: 600; padding: 8px 0; }
+.sajta-intro { max-width: 70ch; font-size: 14px; }
+.sajta-switches { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; max-width: 900px; }
+.sajta-switch { display: flex; gap: 12px; align-items: flex-start; padding: 12px 16px; border-top: 1px solid #f0f0f1; }
+.sajta-switch:first-child { border-top: 0; }
+.sajta-switch input { margin-top: 3px; }
+.sajta-switch label strong { display: block; margin-bottom: 2px; }
+.sajta-switch label span { color: #50575e; }
+.sajta-cleanup { max-width: 600px; margin-bottom: 12px; }
+.sajta-cleanup .num { text-align: right; width: 80px; }
+.sajta-stat { color: #50575e; }
+.sajta-widget { display: flex; gap: 16px; align-items: flex-start; }
+.sajta-widget p { margin: 0 0 6px; }
+.sajta-actions { margin-top: 12px; display: flex; gap: 10px; align-items: center; }
+.sajta-muted { color: #646970; font-size: 12px; }
